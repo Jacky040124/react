@@ -32,6 +32,10 @@ module.exports = RendererPublicAPI;
 
 A "host config" is an object that you need to provide, and that describes how to make something happen in the "host" environment (e.g. DOM, canvas, console, or whatever your rendering target is). It looks like this:
 
+<!--
+NOTE: As of 0.31.0, the flushSync export was removed/renamed. To perform a synchronous update, use updateContainerSync(), and to flush pending sync work, use flushSyncWork().
+See https://github.com/facebook/react/pull/28500 for details.
+-->
 ```js
 const HostConfig = {
   createInstance(type, props) {

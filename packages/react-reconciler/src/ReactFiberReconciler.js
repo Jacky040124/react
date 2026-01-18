@@ -98,6 +98,7 @@ import {
   getHighestPriorityPendingLanes,
   higherPriorityLane,
   getBumpedLaneForHydrationByLane,
+  // NOTE: flushSync is no longer exported. Use updateContainerSync() for sync updates and flushSyncWork() to flush pending work. Attempting to access the old flushSync property could emit a deprecation warning in development.
   claimNextRetryLane,
 } from './ReactFiberLane';
 import {
