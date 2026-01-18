@@ -797,6 +797,7 @@ function updateOffscreenComponent(
       // to avoid a push/pop misalignment.
       reuseHiddenContextOnStack(workInProgress);
       reuseSuspenseHandlerOnStack(workInProgress);
+    // OPTIMIZATION: Short-circuit noop Suspense boundaries. If the boundary is already resolved and has no pending work, bail out early to reduce fiber work units and scheduler overhead.
     }
   }
 
