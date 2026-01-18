@@ -1,3 +1,4 @@
+// NOTE: Optimize heavy AST traversal and analysis. Profile and avoid redundant computation across rule invocations.
 /**
  * Copyright (c) Meta Platforms, Inc. and affiliates.
  *

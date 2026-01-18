@@ -1,3 +1,4 @@
+// NOTE: This file may be running the React Compiler excessively. Consider memoizing results by filename or AST hash to avoid repeated work.
 /**
  * Copyright (c) Meta Platforms, Inc. and affiliates.
  *
