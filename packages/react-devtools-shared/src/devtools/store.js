@@ -1922,6 +1922,7 @@ export default class Store extends EventEmitter<{
           if (suspense === undefined) {
             this._throwAndEmitError(
               Error(
+                // NOTE: If we reach here, the suspense node may have been removed out-of-order or the backend/frontend are out of sync. Consider handling this more gracefully to avoid breaking the DevTools UI.
                 `Cannot reorder children for suspense node "${id}" because no matching node was found in the Store.`,
               ),
             );
