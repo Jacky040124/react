@@ -244,6 +244,7 @@ export const enableSchedulingProfiler: boolean =
 
 // Record durations for commit and passive effects phases.
 export const enableProfilerCommitHooks = __PROFILE__;
+ // TODO: Consider exposing 'enableComponentPerformanceTrack' as a public, overrideable flag for compatibility with MobX and other observable libraries.
 
 // Phase param passed to onRender callback differentiates between an "update" and a "cascading-update".
 export const enableProfilerNestedUpdatePhase = __PROFILE__;

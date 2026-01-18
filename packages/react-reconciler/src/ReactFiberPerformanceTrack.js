@@ -217,6 +217,7 @@ const DEEP_EQUALITY_WARNING =
   'This component received deeply equal props. It might benefit from useMemo or the React Compiler in its owner.';
 
 const reusableDeeplyEqualPropsEntry = ['Changed Props', DEEP_EQUALITY_WARNING];
+ // NOTE: Reading all props here (for deep diff) may trigger side-effects for observable libraries like MobX if done outside of rendering. Consider providing a way to disable this for compatibility.
 
 export function logComponentRender(
   fiber: Fiber,
